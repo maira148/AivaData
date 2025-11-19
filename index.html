@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aiva Data – Automated Bookkeeping & Financial Intelligence</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            background: #f0f3ff;
+            color: #1f1f1f;
+            overflow-x: hidden;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #8b5cf6, #6366f1, #3b82f6);
+            padding: 22px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        header img {
+            height: 60px;
+        }
+        nav a {
+            margin-left: 28px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+        nav a:hover {
+            opacity: 0.8;
+            transform: translateY(-2px);
+        }
+
+        /* HERO */
+        .hero {
+            padding: 110px 40px;
+            text-align: center;
+            background: linear-gradient(180deg, #ffffff, #eef0ff, #d8dcff);
+            animation: fadeIn 1.5s ease;
+        }
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 25px;
+            font-weight: 900;
+            background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero p {
+            font-size: 19px;
+            max-width: 780px;
+            margin: auto;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 40px;
+        }
+        h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #6d28d9, #4f46e5, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* CARDS */
+        .services, .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        .service-card {
+            background: white;
+            padding: 35px;
+            border-radius: 22px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+            border: 2px solid transparent;
+            transition: 0.35s ease;
+            background: linear-gradient(#ffffff, #ffffff) padding-box,
+                        linear-gradient(120deg, #8b5cf6, #3b82f6) border-box;
+        }
+        .service-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+        }
+        .service-card h3 {
+            color: #4f46e5;
+            margin-bottom: 14px;
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .benefits li {
+            margin-bottom: 15px;
+            font-size: 17px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 50px;
+            margin-top: 50px;
+            background: linear-gradient(90deg, #8b5cf6, #6366f1, #3b82f6);
+            color: white;
+            font-size: 16px;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .service-card { animation: fadeIn 1s ease; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo1.png" alt="Aiva Data Logo" />
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#automation">Automation</a>
+            <a href="#compare">Comparison</a>
+            <a href="#clients">Clients</a>
+            <a href="#workflow">Workflow</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Aiva Data – Automated Bookkeeping for Modern Businesses</h1>
+        <p>
+            Hi, I’m Maira — founder of Aiva Data. I help small and medium businesses save time, reduce costs, and remove the stress of messy financial data.
+            Aiva Data cleans raw data, categorizes transactions using AI, performs reconciliation, generates dashboards, and produces a trial balance automatically.
+        </p>
+    </div>
+
+    <section id="services">
+        <h2>Our Core Services</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>Automated Bookkeeping</h3>
+                <p>Instantly clean, categorize, and structure financial data from any Excel or CSV file.</p>
+            </div>
+            <div class="service-card">
+                <h3>AI-Powered Analysis</h3>
+                <p>Identify trends, KPIs, anomalies, and profitability insights automatically.</p>
+            </div>
+            <div class="service-card">
+                <h3>Dashboards & Visualization</h3>
+                <p>Interactive dashboards for income, expenses, cashflow, and trends.</p>
+            </div>
+            <div class="service-card">
+                <h3>Forecasting & Budgeting</h3>
+                <p>Plan revenue, expenses, and cashflow using smart forecasting models.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="automation">
+        <h2>Automation Powered by AI</h2>
+        <p style="max-width: 800px; margin: auto; text-align: center; line-height: 1.6;">
+            Aiva Data  automate bookkeeping tasks in seconds.
+            Upload any financial file — the system cleans, categorizes, reconciles, analyzes, and generates reports instantly.
+        </p>
+    </section>
+
+    <section id="compare">
+        <h2>Why Aiva Data Beats Others</h2>
+        <p style="max-width: 800px; margin: auto; text-align: center; line-height: 1.6;">
+            Aiva Data focuses on the most painful part of accounting — raw data cleanup and categorization. .
+        </p>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Automatic Categorization</h3>
+                <p>AI + fuzzy matching + TF-IDF — accuracy improves every month.</p>
+            </div>
+            <div class="service-card">
+                <h3>Works With Any CSV/Excel</h3>
+                <p>No fixed templates. Upload messy files from any platform.</p>
+            </div>
+            <div class="service-card">
+                <h3>Auto Reconciliation</h3>
+                <p>Matches transactions using date/amount tolerance and similarity.</p>
+            </div>
+            <div class="service-card">
+                <h3>Simple & Cost-Efficient</h3>
+                <p>Perfect for small businesses and accountants who want speed.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="clients">
+        <h2>Who We Help</h2>
+        <ul class="benefits" style="max-width: 700px; margin: auto;">
+            <li>Small businesses needing simple, fast reporting</li>
+            <li>Accountants managing multiple clients</li>
+            <li>E-commerce sellers (Daraz, Shopify, Amazon)</li>
+            <li>Freelancers & agencies using Excel for bookkeeping</li>
+            <li>Startups and finance teams needing automation</li>
+        </ul>
+    </section>
+
+    <section id="workflow">
+        <h2>How Aiva Data Works</h2>
+        <ul class="benefits" style="max-width: 700px; margin: auto;">
+            <li>Upload any CSV/Excel file</li>
+            <li>System auto-cleans and removes duplicates</li>
+            <li>AI categorizes transactions</li>
+            <li>Automatic debit/credit assignment</li>
+            <li>Bank reconciliation with fuzzy logic</li>
+            <li>Dashboard + summaries generated instantly</li>
+            <li>Trial balance & tax estimate created automatically</li>
+            <li>Download ready-to-send reports</li>
+        </ul>
+    </section>
+
+    <footer>
+        © 2025 Aiva Data — Automated Bookkeeping & Financial Intelligence<br />
+        Email: mairazzzz120@gmail.com | LinkedIn: linkedin.com/in/mayra-m-198b58241
+    </footer>
+
+</body>
+</html>
