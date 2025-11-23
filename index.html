@@ -80,12 +80,12 @@
         }
 
         /* CARDS */
-        .services, .service-grid {
+        .services, .service-grid, .pricing-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 40px;
         }
-        .service-card {
+        .service-card, .pricing-card {
             background: white;
             padding: 35px;
             border-radius: 22px;
@@ -95,15 +95,27 @@
             background: linear-gradient(#ffffff, #ffffff) padding-box,
                         linear-gradient(120deg, #8b5cf6, #3b82f6) border-box;
         }
-        .service-card:hover {
+        .service-card:hover, .pricing-card:hover {
             transform: translateY(-10px) scale(1.02);
             box-shadow: 0 15px 35px rgba(0,0,0,0.18);
         }
-        .service-card h3 {
+        .service-card h3, .pricing-card h3 {
             color: #4f46e5;
             margin-bottom: 14px;
             font-weight: 700;
             font-size: 20px;
+        }
+
+        .pricing-card p {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .pricing-card span {
+            display: block;
+            font-size: 28px;
+            font-weight: 800;
+            margin-top: 10px;
+            color: #8b5cf6;
         }
 
         .benefits li {
@@ -126,7 +138,7 @@
             from { opacity: 0; transform: translateY(40px); }
             to { opacity: 1; transform: translateY(0); }
         }
-        .service-card { animation: fadeIn 1s ease; }
+        .service-card, .pricing-card { animation: fadeIn 1s ease; }
     </style>
 </head>
 <body>
@@ -138,6 +150,7 @@
             <a href="#compare">Comparison</a>
             <a href="#clients">Clients</a>
             <a href="#workflow">Workflow</a>
+            <a href="#pricing">Pricing</a>
         </nav>
     </header>
 
@@ -174,7 +187,7 @@
     <section id="automation">
         <h2>Automation Powered by AI</h2>
         <p style="max-width: 800px; margin: auto; text-align: center; line-height: 1.6;">
-            Aiva Data  automate bookkeeping tasks in seconds.
+            Aiva Data automates bookkeeping tasks in seconds.
             Upload any financial file — the system cleans, categorizes, reconciles, analyzes, and generates reports instantly.
         </p>
     </section>
@@ -182,7 +195,7 @@
     <section id="compare">
         <h2>Why Aiva Data Beats Others</h2>
         <p style="max-width: 800px; margin: auto; text-align: center; line-height: 1.6;">
-            Aiva Data focuses on the most painful part of accounting — raw data cleanup and categorization. .
+            Aiva Data focuses on the most painful part of accounting — raw data cleanup and categorization.
         </p>
         <div class="service-grid">
             <div class="service-card">
@@ -227,6 +240,72 @@
             <li>Trial balance & tax estimate created automatically</li>
             <li>Download ready-to-send reports</li>
         </ul>
+    </section>
+
+    <section id="pricing">
+        <h2>Pricing Plans & Services</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <p>For businesses with less than 500 transactions/month</p>
+                <p><strong>Included Services:</strong></p>
+                <ul>
+                    <li>Transaction Categorization & Bookkeeping</li>
+                    <li>Summaries & Dashboards</li>
+                    <li>AR / AP Reconciliation</li>
+                    <li>Budgeting & Forecasting</li>
+                    <li>Audit-Ready Reports</li>
+                    <li>Tax Calculation (client-provided rules)</li>
+                </ul>
+                <span>$300 – $500 / month</span>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Basic</h3>
+                <p>For businesses with 500 – 1,000 transactions/month</p>
+                <p><strong>Included Services:</strong></p>
+                <ul>
+                    <li>Transaction Categorization & Full Bookkeeping</li>
+                    <li>Summaries & Dashboards</li>
+                    <li>AR / AP Reconciliation</li>
+                    <li>Budgeting & Forecasting</li>
+                    <li>Audit-Ready Reports</li>
+                    <li>Tax Calculation (client-provided rules)</li>
+                </ul>
+                <span>$600 – $900 / month</span>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Premium</h3>
+                <p>For businesses with 1,000 – 5,000 transactions/month</p>
+                <p><strong>Included Services:</strong></p>
+                <ul>
+                    <li>Advanced Categorization & Full Bookkeeping</li>
+                    <li>Detailed Summaries & Interactive Dashboards</li>
+                    <li>AR / AP Reconciliation</li>
+                    <li>Budgeting & Forecasting</li>
+                    <li>Audit-Ready Reports</li>
+                    <li>Tax Calculation (client-provided rules)</li>
+                </ul>
+                <span>$1,200 – $1,500 / month</span>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Enterprise</h3>
+                <p>For businesses with more than 5,000 transactions/month</p>
+                <p><strong>Included Services:</strong></p>
+                <ul>
+                    <li>Custom Categorization & Full Bookkeeping</li>
+                    <li>Advanced Summaries & Dashboards</li>
+                    <li>AR / AP Reconciliation</li>
+                    <li>Budgeting & Forecasting</li>
+                    <li>Audit-Ready Reports</li>
+                    <li>Tax Calculation (client-provided rules)</li>
+                    <li>Custom Solutions & Analytics</li>
+                </ul>
+                <span>Custom Pricing</span>
+            </div>
+        </div>
     </section>
 
     <footer>
