@@ -123,6 +123,17 @@
             font-size: 17px;
         }
 
+        /* IMAGE & VIDEO STYLES */
+        .content-media {
+            text-align: center;
+            margin: 50px 0;
+        }
+        .content-media img, .content-media video {
+            max-width: 85%;
+            border-radius: 20px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+        }
+
         /* FOOTER */
         footer {
             text-align: center;
@@ -162,6 +173,11 @@
         </p>
     </div>
 
+    <!-- IMAGE 1 -->
+    <div class="content-media">
+        <img src="automation.jpg" alt="Our Dashboard Preview" />
+    </div>
+
     <section id="services">
         <h2>Our Core Services</h2>
         <div class="services">
@@ -184,6 +200,14 @@
         </div>
     </section>
 
+    <!-- VIDEO -->
+    <div class="content-media">
+        <video autoplay muted loop playsinline>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
     <section id="automation">
         <h2>Automation Powered by AI</h2>
         <p style="max-width: 800px; margin: auto; text-align: center; line-height: 1.6;">
@@ -191,6 +215,11 @@
             Upload any financial file — the system cleans, categorizes, reconciles, analyzes, and generates reports instantly.
         </p>
     </section>
+
+    <!-- IMAGE 2 -->
+    <div class="content-media">
+        <img src="dashboard.jpg" alt="AI Analysis Preview" />
+    </div>
 
     <section id="compare">
         <h2>Why Aiva Data Beats Others</h2>
